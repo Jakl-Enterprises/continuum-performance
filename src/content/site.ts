@@ -162,24 +162,65 @@ export const pricing = {
   ],
 };
 
-// PLACEHOLDER testimonials: replace with real quotes from members who agreed to be quoted.
+// Client testimonials, from Kate's testimonials document (December 2026). Wording
+// is the clients' own; only emoji were left out. Clients are not named: add a
+// first name to `name` only with that client's permission.
+// `highlight` is an exact sentence from the quote, shown on the front page for
+// the testimonials with `featured: true`; the full quotes are on /testimonials/.
 export const testimonials = [
   {
-    quote: 'Replace this with a real member quote about their results and experience.',
-    name: 'Member name',
-    detail: 'Member since 20XX',
+    name: '',
+    detail: 'Personal training client',
+    featured: true,
+    highlight: 'She knows how to push you outside of your comfort zone while never making you feel like you aren’t capable of something.',
+    quote: [
+      'Kate is truly one of a kind! She is such an amazing coach, and I cannot recommend her enough. She knows how to push you outside of your comfort zone while never making you feel like you aren’t capable of something. She genuinely cares about her clients, their progress, and their goals.',
+      'What I love most about Kate is that her focus goes beyond physical appearance. She cares about your overall health, strength, confidence, and helping you feel good both inside and out. You can tell she truly wants the best for everyone she works with.',
+      'If you’re looking for a coach who will believe in you, encourage you, challenge you, and genuinely care about your journey, Kate is your girl!',
+    ],
   },
   {
-    quote: 'Replace this with a real athlete or parent quote about the athlete program.',
-    name: 'Member name',
-    detail: 'Athlete parent',
+    name: '',
+    detail: 'In-home training after her fifth baby',
+    featured: false,
+    highlight: 'She customized workouts to what I had on hand while also helping me meet my health goals.',
+    quote: [
+      'Kate was a valuable asset to my health journey, especially after having my 5th baby. She was so flexible with her schedule and respected my desire to work out in the comfort of my home rather than a full-size gym. She customized workouts to what I had on hand while also helping me meet my health goals. She pushed me outside of my comfort zone and inspired me to set goals I never would have on my own (such as running a half marathon!) I will always be grateful for how all Kate taught me regarding fitness and mindset.',
+    ],
   },
   {
-    quote: 'Replace this with a real quote from someone who came back from an injury.',
-    name: 'Member name',
-    detail: 'Return to Performance',
+    name: '',
+    detail: 'Strength and nutrition coaching',
+    featured: true,
+    highlight: 'My body fat dropped from 18% to 15%, and even more exciting, my bone density not only stopped decreasing but actually increased a little.',
+    quote: [
+      'Kate has been a pleasure to work with! After working with her for just a month, I had a DEXA scan in April and another one last week—and all of my numbers improved! My body fat dropped from 18% to 15%, and even more exciting, my bone density not only stopped decreasing but actually increased a little.',
+      'I had intended to use my partnership with Kate solely to have her build weight workout schedules for me, but she has also helped me improve my eating habits, stay motivated with cardio and strength training, and keep a positive attitude throughout the process. She’s also incredibly knowledgeable and always available to answer my health and fitness questions. I’m so grateful for her encouragement, expertise, and support. I highly recommend Kate!',
+    ],
+  },
+  {
+    name: '',
+    detail: 'A 10K and a half marathon at 40',
+    featured: true,
+    highlight: 'Kate made the exercising and lifting world less scary and intimidating to me.',
+    quote: [
+      'I felt extremely lucky to have found Kate, and have her as a coach and trainer during some pivotal times in my health and wellness journey. She encouraged and cheered me while helping me set attainable personal goals. Even running a 10K and a half marathon with me, as I set that goal with turning 40, post my 5th baby. Kate made the exercising and lifting world less scary and intimidating to me. With a personality that made it fun and comfortable. She is so personable and kind. Upbeat and encouraging. Truly the very best.',
+    ],
+  },
+  {
+    name: '',
+    detail: 'Strength training for a marathon',
+    featured: false,
+    highlight: 'Sometimes the biggest victories happen outside the running shoes!',
+    quote: [
+      'Marathon training is not just about running miles! It’s also about building strength, confidence, and overcoming fears.',
+      'I used to be scared of this machine, but thanks to my amazing trainer’s patience, encouragement, and guidance, I’m learning to push past my limits!',
+      'Thank you for helping me get stronger and preparing me for my marathon. Sometimes the biggest victories happen outside the running shoes!',
+    ],
   },
 ];
+
+export type Testimonial = (typeof testimonials)[number];
 
 export const faqs = [
   {
