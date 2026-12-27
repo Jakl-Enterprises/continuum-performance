@@ -4,14 +4,19 @@ Marketing website for Continuum Performance: a single-page site for a strength, 
 athletic-performance gym. React + TypeScript (Vite) and Tailwind CSS.
 
 Sections: hero, the Continuum Method (Assess → Build → Perform → Sustain), programs, coaches,
-memberships/pricing, member testimonials, FAQ, and a contact / free-assessment form.
+memberships/pricing, client testimonials, FAQ, and a contact / free-assessment form. A separate
+**Client stories** page (`/testimonials/`) shows every testimonial in full.
 
 ## Editing the content
 
 Every word, price and contact detail is in **`src/content/site.ts`**. Anything marked
-`PLACEHOLDER` there is sample content: the address, phone, email, hours, coaches, prices, stats
-and testimonials all need replacing with the real thing before launch. Coach photos go in
+`PLACEHOLDER` there is sample content: the address, phone, email, hours, coaches, prices and stats
+all need replacing with the real thing before launch. Coach photos go in
 `public/` (see the comment in `src/components/Coaches.tsx`).
+
+Testimonials are Kate's real client quotes. The three marked `featured` show one sentence
+(`highlight`, which must be the client's exact words) on the front page. Clients are
+unnamed: add a first name only with that client's permission.
 
 ## Brand
 
